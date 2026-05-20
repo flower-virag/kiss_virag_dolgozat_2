@@ -12,13 +12,11 @@ body{
     text-align: justify;
 }
 
-
-
 main{
     background-color: rgb(206, 157, 100);
     margin: auto;
-    max-width: 80%;
-    
+    max-width: 1200px;
+    width: 80%;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
     grid-template-areas: 
@@ -30,11 +28,16 @@ main{
 
 header{
     grid-area: h;
+    background-color: rgb(177, 126, 68);
 }
 
 nav{
     grid-area: n;
     background-color: rgb(177, 126, 68);
+}
+
+ul{
+    padding: 0;
 }
 
 nav li{
@@ -63,6 +66,7 @@ article{
 
 footer{
     grid-area: f;
+    margin: auto;
 }
 
 h2{
@@ -78,19 +82,31 @@ img{
 }
 
 #kommunikacio{
+    font-style: italic;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 10px;
 }
 
+
 @media (max-width: 600px) {
 
-main {
-    grid-template-columns: 1fr;
-    grid-template-areas:
-    "h"
-    "a"
-    "n"
-    "f";
+    main {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+        "h"
+        "a"
+        "n"
+        "f";
+        text-size-adjust: calc(10px + 2vw);
+        }
+
+    nav ul {
+        grid-template-columns: 1fr;
+    }
+
+    #kommunikacio{
+        grid-template-columns: 1fr;
     }
 }
